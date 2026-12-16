@@ -1,0 +1,26 @@
+﻿<Window x:Class="Zadanie_Yehor_Havryleichenko.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Zadanie_Yehor_Havryleichenko"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+
+        <TextBox x:Name="text"  HorizontalAlignment="Left" Margin="516,94,0,0" Text="podaj cos" VerticalAlignment="Top" Width="134" Height="61" />
+        <DatePicker  x:Name="data" HorizontalAlignment="Left" Margin="516,196,0,0" VerticalAlignment="Top" Height="73" Width="140"/>
+        <Button x:Name="przycisk" Content="Dodaj" HorizontalAlignment="Left" Margin="519,321,0,0" VerticalAlignment="Top" Height="58" Width="142" Click="przycisk_Click"/>
+        <ListView x:Name="listwiw" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="49,89,571,55">
+            <ListView.View>
+                <GridView>
+                    <GridViewColumn/>
+
+                </GridView>
+            </ListView.View>
+        </ListView>
+        <Label Content="Tytul" HorizontalAlignment="Left" Margin="428,108,0,0" VerticalAlignment="Top" Height="30" Width="58"/>
+        <Label Content="Termin" HorizontalAlignment="Left" Margin="428,215,0,0" VerticalAlignment="Top" Height="30" Width="58"/>
+
+    </Grid>
+</Window>
